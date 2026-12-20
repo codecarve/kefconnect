@@ -1,4 +1,11 @@
 {
+  "0.1.9": {
+    "en": "Adds GitHub Sponsors support and updates the App Store description.",
+    "nl": "Voegt GitHub Sponsors-ondersteuning toe en werkt de App Store-beschrijving bij.",
+    "fr": "Ajoute la prise en charge de GitHub Sponsors et met à jour la description de l'App Store.",
+    "de": "Fügt GitHub Sponsors-Unterstützung hinzu und aktualisiert die App Store-Beschreibung.",
+    "es": "Añade compatibilidad con GitHub Sponsors y actualiza la descripción de la App Store."
+  },
   "0.1.8": {
     "en": "Fixes LS50 Wireless II firmware v4.1 control. Adds phono input for LS60 Wireless.",
     "nl": "Lost besturingsproblemen op met LS50 Wireless II firmware v4.1. Phono-ingang toegevoegd voor LS60 Wireless.",
@@ -14,10 +21,10 @@
     "es": "Control de encendido añadido"
   },
   "0.1.6": {
-    "en": "🎉 Hello KEF! Premium wireless audio meets smart home automation",
-    "nl": "🎉 Hallo KEF! Premium draadloze audio ontmoet smart home automatisering",
-    "fr": "🎉 Bonjour KEF! L'audio sans fil premium rencontre la domotique intelligente",
-    "de": "🎉 Hallo KEF! Premium-Wireless-Audio trifft auf Smart-Home-Automatisierung",
-    "es": "🎉 ¡Hola KEF! Audio inalámbrico premium se encuentra con la domótica inteligente"
+    "en": "Hello KEF. Control your wireless speakers from Homey.",
+    "nl": "Hallo KEF. Bedien je draadloze speakers vanuit Homey.",
+    "fr": "Bonjour KEF. Contrôlez vos haut-parleurs depuis Homey.",
+    "de": "Hallo KEF. Steuern Sie Ihre Lautsprecher von Homey.",
+    "es": "Hola KEF. Controla tus altavoces desde Homey."
   }
 }
